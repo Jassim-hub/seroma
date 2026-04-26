@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Photo gallery of Seroma Christian High School — campus life, sports, academics, and events."/>
+  <title>Gallery | Seroma Christian High School</title>
+  <link rel="icon" type="image/jpeg" href="assets/seromabadge.jpg?v=2"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <span>📞 +256 392 792 219</span>
+        <span>✉️ seroma.ac@gmail.com</span>
+      </div>
+      <div class="topbar-right">
+        <span>📍 Kyetume, Nakisunga, Mukono</span>
+      </div>
+    </div>
+  </div>
+
+  <nav>
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <div class="logo-crest"><img src="assets/seromabadge.jpg?v=2" alt="Seroma Logo" style="width:100%; height:100%; object-fit:cover; border-radius:50%;"/></div>
+          <div class="logo-text">
+            <h1>Seroma Christian<br/>High School</h1>
+            <p>"Heads but Not Tails" — Deut. 28:13</p>
+          </div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html" class="nav-cta">Apply Now</a></li>
+        </ul>
+        <button class="hamburger" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="academics.html">Academics</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Apply Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Photo Gallery</h1>
+      <p>A glimpse into the vibrant life at Seroma — academics, worship, sports, culture, and community.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Gallery</span>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <!-- FILTERS -->
+      <div class="gallery-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="campus">Campus</button>
+        <button class="filter-btn" data-filter="sports">Sports</button>
+        <button class="filter-btn" data-filter="academics">Academics</button>
+        <button class="filter-btn" data-filter="chapel">Chapel & Faith</button>
+        <button class="filter-btn" data-filter="arts">Arts & Culture</button>
+        <button class="filter-btn" data-filter="events">Events</button>
+      </div>
+
+      <!-- GALLERY GRID -->
+      <div class="gallery-grid">
+
+        <div class="gallery-item" data-category="campus">
+          <img src="assets/mainschoolbuilding.jpg" alt="Main School Building" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Main School Building</h4>
+            <p>The iconic entrance to Seroma Christian High School, Kyetume</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="chapel">
+          <img src="assets/chapel service.jpg" alt="Chapel Service" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Wednesday Chapel</h4>
+            <p>Every Wednesday the entire school gathers for worship and the Word</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="sports">
+          <img src="assets/footballmatch.jpg" alt="Football Match" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Football Championship</h4>
+            <p>Seroma football team competing in the District Schools League</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="academics">
+          <img src="assets/sciencelab.jpg" alt="Science Lab" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Biology Laboratory</h4>
+            <p>Students conducting practical experiments in our science lab</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="arts">
+          <img src="assets/MDD.jpg" alt="Music Dance and Drama" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Music, Dance & Drama</h4>
+            <p>National MDD competition — Seroma takes top honors</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="events">
+          <img src="assets/Prizegiving.jpg" alt="Prize Giving Day" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Prize Giving Ceremony</h4>
+            <p>Celebrating academic excellence at our annual awards event</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="sports">
+          <img src="assets/basketballcourt.jpg" alt="Basketball Court" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Basketball</h4>
+            <p>Students in action on our outdoor basketball court</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="chapel">
+          <img src="assets/studentcamp.jpg" alt="Student Camp" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Annual Student Camp</h4>
+            <p>Spiritual retreats that transform lives and deepen faith</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="academics">
+          <img src="assets/library.jpg" alt="School Library" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>School Library</h4>
+            <p>Our well-stocked library — a space for quiet study and research</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="events">
+          <img src="assets/openday.jpg" alt="Open Day" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Open Day</h4>
+            <p>Parents and prospective students tour our vibrant campus</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="sports">
+          <img src="assets/netball.jpg" alt="Netball" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Netball Team</h4>
+            <p>Seroma girls netball team — regional champions 2023</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="campus">
+          <img src="assets/dormitories.jpg" alt="Dormitories" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Student Dormitories</h4>
+            <p>Safe, clean, and comfortable boarding facilities for all students</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="arts">
+          <img src="assets/choir.jpg" alt="School Choir" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Seroma School Choir</h4>
+            <p>Our award-winning choir lifting voices in praise and competition</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="academics">
+          <img src="assets/computerlab.jpg" alt="Computer Lab" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>ICT Laboratory</h4>
+            <p>Students learning digital skills for the 21st century</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="events">
+          <img src="assets/outreach.jpg" alt="Outreach" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Community Outreach</h4>
+            <p>Students and staff serving the local community with love and purpose</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="campus">
+          <img src="assets/dininghall.jpg" alt="Dining Hall" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Dining Hall</h4>
+            <p>Nutritious meals served daily for our boarding students</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="sports">
+          <img src="assets/athleticsday.jpg" alt="Athletics" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Athletics Day</h4>
+            <p>Annual inter-house athletics competition — showcasing talent and speed</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="chapel">
+          <img src="assets/praiseandworship.jpg" alt="Praise & Worship" style="width:100%; height:100%; object-fit:cover; display:block;"/>
+          <div class="gallery-overlay">
+            <h4>Worship Session</h4>
+            <p>Students leading praise and worship — the heartbeat of Seroma</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lbClose">&times;</button>
+    <div class="lightbox-content">
+      <span class="lightbox-emoji" id="lbEmoji">🏫</span>
+      <p class="lightbox-caption" id="lbCaption"></p>
+    </div>
+  </div>
+
+  <!-- VIDEO SECTION -->
+  <section style="background:var(--navy); padding:80px 0;">
+    <div class="container" style="text-align:center;">
+      <span class="section-tag" style="color:var(--gold-light);">Virtual Tour</span>
+      <h2 class="section-title" style="color:var(--white); margin-bottom:16px;">Take a Virtual Tour</h2>
+      <div class="section-line" style="margin:0 auto 24px;"></div>
+      <p style="color:rgba(255,255,255,0.75); font-size:1rem; margin-bottom:36px; max-width:560px; margin-left:auto; margin-right:auto; line-height:1.8;">
+        Can't visit in person? Contact our admissions office to schedule a guided virtual tour of the Seroma campus, or visit us every first Saturday of the month for our Open Day.
+      </p>
+      <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+        <a href="contact.html" class="btn btn-primary">Schedule a Visit</a>
+        <a href="contact.html" class="btn btn-outline">Contact Admissions</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Seroma Christian High School</h3>
+          <p>A vibrant school community where faith, learning, and life come together every day in Mukono, Uganda.</p>
+          <p class="footer-verse">"Heads but Not Tails" — Deuteronomy 28:13</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact & Apply</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Gallery Categories</h4>
+          <ul>
+            <li><a href="#">Campus Life</a></li>
+            <li><a href="#">Sports & Games</a></li>
+            <li><a href="#">Academics</a></li>
+            <li><a href="#">Chapel & Faith</a></li>
+            <li><a href="#">Arts & Culture</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+256392792219">+256 392 792 219</a></li>
+            <li><a href="mailto:seroma.ac@gmail.com">seroma.ac@gmail.com</a></li>
+            <li><a href="#">Kyetume, Nakisunga, Mukono</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 Seroma Christian High School. All rights reserved.</span>
+        <span>Designed by the Round Table</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
